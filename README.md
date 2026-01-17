@@ -22,11 +22,16 @@ ProofDrop is a web3 dApp that allows users to **create and claim token drops** u
 ---
 ## Screenshots
 
-(src/assets/screenshots/HomePage.png)
+## Screenshots
 
-(src/assets/screenshots/WithData.png)
+1️⃣ Home Page  
+![Home Page](src/assets/screenshots/HomePage.png)
 
-(src/assets/screenshots/Claimed.png)
+2️⃣ Create Drop with Data  
+![With Data](src/assets/screenshots/WithData.png)
 
-(src/assets/screenshots/4_token_balance.png)
+3️⃣ Claimed Drop  
+![Claimed](src/assets/screenshots/Claimed.png)
+
+
 
